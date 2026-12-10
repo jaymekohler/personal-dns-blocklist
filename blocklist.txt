@@ -9,6 +9,7 @@
 ||doubleverify.com^
 ||googleadservices.com^
 ||ironsource.mobi^
+||pixel-config.reddit.com^
 ||rubiconproject.com^
 ||snap.licdn.com^
 ||statdynamic.com^
