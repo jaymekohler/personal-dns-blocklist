@@ -3,7 +3,7 @@ Supplementary DNS blocklists for AdGuard Home, maintained with version control.
 
 ## Lists
 
-- [blocklist.txt](blocklist.txt): 23 conservative DNS rules for advertising, analytics, attribution and telemetry. Start here, after reviewing the rules. Not guaranteed free of false positives.
+- [blocklist.txt](blocklist.txt): 24 conservative DNS rules for advertising, analytics, attribution and telemetry. Start here, after reviewing the rules. Not guaranteed free of false positives.
 - [aggressive.txt](aggressive.txt): 56 optional higher-risk rules. Review or promote individual rules rather than enabling this entire list. May break video playback, sign-in, website consent, affiliate/email links, fraud checks, notifications or app features.
 - [allowlist.txt](allowlist.txt): contains reserved `example.invalid` and `example.test` placeholders so the subscription can be initialized; add only confirmed operational exceptions.
 
@@ -11,10 +11,10 @@ Supplementary DNS blocklists for AdGuard Home, maintained with version control.
 
 Under Filters > DNS blocklists, add a custom list with the URL:
 
-- Primary: https://raw.githubusercontent.com/jaymekohler/personal-dns-blocklist/main/blocklist.txt
-- Optional aggressive: https://raw.githubusercontent.com/jaymekohler/personal-dns-blocklist/main/aggressive.txt
+- Primary: https://raw.githubusercontent.com/jaymekohler/personal-dns-blocklist/refs/heads/main/blocklist.txt
+- Optional aggressive: https://raw.githubusercontent.com/jaymekohler/personal-dns-blocklist/refs/heads/main/aggressive.txt
 
-Add https://raw.githubusercontent.com/jaymekohler/personal-dns-blocklist/main/allowlist.txt under Filters > DNS allowlists, not DNS blocklists. Refresh the lists and inspect filtering status and query logs. A commit changes the published file; each resolver uses its configured refresh interval. Do not assume synchronized instances have updated until verified.
+Add https://raw.githubusercontent.com/jaymekohler/personal-dns-blocklist/refs/heads/main/allowlist.txt under Filters > DNS allowlists, not DNS blocklists. Refresh the lists and inspect filtering status and query logs. A commit changes the published file; each resolver uses its configured refresh interval. Do not assume synchronized instances have updated until verified.
 
 ## Maintenance
 
