@@ -1,0 +1,30 @@
+! Title: Personal DNS Blocklist
+! Description: Conservative starting candidates; not yet household-tested.
+! Native AdGuard DNS rules; each rule includes subdomains.
+
+! Advertising and ad verification
+||ad.doubleclick.net^
+||adservice.google.com^
+||c.amazon-adsystem.com^
+||doubleverify.com^
+||googleadservices.com^
+||ironsource.mobi^
+||rubiconproject.com^
+||snap.licdn.com^
+||statdynamic.com^
+||udc.yahoo.com^
+
+! Analytics and attribution endpoints
+||analytics.pinterest.com^
+||analytics.twitter.com^
+||api.segment.io^
+||app.adjust.com^
+||app.appsflyer.com^
+||control.kochava.com^
+||eu.posthog.com^
+||us.i.posthog.com^
+
+! Device telemetry (may affect diagnostics)
+||ngfts.lge.com^
+||settings-win.data.microsoft.com^
+||xp.apple.com^

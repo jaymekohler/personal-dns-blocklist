@@ -1,0 +1,83 @@
+! Title: Personal DNS Blocklist - Aggressive
+! Description: Optional higher-risk candidates. Do not enable wholesale without accepting possible breakage.
+! Native AdGuard DNS rules; each rule includes subdomains.
+
+! Broad analytics, tag management, attribution and fraud prevention
+||adjust.com^
+||appsflyer.com^
+||bnc.lt^
+||googletagmanager.com^
+||kochava.com^
+||quantcast.com^
+||rudderstack.com^
+||siftscience.com^
+||tagmanager.google.com^
+
+! Social integrations and media (may break login, widgets or playback)
+||connect.facebook.net^
+||graph.facebook.com^
+||graph.instagram.com^
+||i.instagram.com^
+||redirector.googlevideo.com^
+||s.youtube.com^
+||widgets.pinterest.com^
+
+! Consent management (may prevent sites from loading or consent choices from working)
+||app.usercentrics.eu^
+||cdn.cookielaw.org^
+||cdn.privacy-mgmt.com^
+||cmp.inmobi.com^
+||cmp.osano.com^
+||consent.trustarc.com^
+||cookiebot.com^
+||fundingchoicesmessages.google.com^
+||geolocation.onetrust.com^
+||privacyportal.onetrust.com^
+||sdk.privacy-center.org^
+
+! Affiliate and email redirect services (may break links)
+||click.linksynergy.com^
+||click.mailchimp.com^
+||go.redirectingat.com^
+||go.skimresources.com^
+||prf.hn^
+||redirect.viglink.com^
+||redirector.skimresources.com^
+||shareasale.com^
+||t.pepperjamnetwork.com^
+||www.anrdoezrs.net^
+||www.awin1.com^
+||www.dpbolvw.net^
+||www.tkqlhce.com^
+||zenaps.com^
+
+! Experimentation, messaging and customer engagement (may break site/app features)
+||a.klaviyo.com^
+||api.onesignal.com^
+||cdn.dynamicyield.com^
+||cdn.onesignal.com^
+||cdn.optimizely.com^
+||clientstream.launchdarkly.com^
+||customer.io^
+||st.dynamicyield.com^
+||static.klaviyo.com^
+||widget.intercom.io^
+
+! Video advertising and delivery (may break embedded media)
+||capi.connatix.com^
+||cd.connatix.com^
+||dai.google.com^
+||mssl.fwmrm.net^
+||prd.jwpltx.com^
+||ssl.p.jwpcdn.com^
+||vid.connatix.com^
+
+! Redundant candidates covered by parent rules in this file:
+! www.googletagmanager.com -> googletagmanager.com
+! consent.cookiebot.com -> cookiebot.com
+! consentcdn.cookiebot.com -> cookiebot.com
+! track.customer.io -> customer.io
+
+! URL-path candidates: DNS cannot match paths; no new rule is generated for these.
+! vk.com/rtrg (do not block vk.com solely for this path)
+! track.customer.io/events (customer.io rule above already covers this host)
