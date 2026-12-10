@@ -9,7 +9,6 @@
 ||googletagmanager.com^
 ||kochava.com^
 ||quantcast.com^
-||rudderstack.com^
 ||siftscience.com^
 ||tagmanager.google.com^
 
@@ -59,7 +58,6 @@
 ||cdn.optimizely.com^
 ||clientstream.launchdarkly.com^
 ||customer.io^
-||st.dynamicyield.com^
 ||static.klaviyo.com^
 ||widget.intercom.io^
 

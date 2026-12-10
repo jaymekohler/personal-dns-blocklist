@@ -28,3 +28,7 @@
 ||ngfts.lge.com^
 ||settings-win.data.microsoft.com^
 ||xp.apple.com^
+
+! Additional customer analytics and tracking
+||rudderstack.com^
+||st.dynamicyield.com^

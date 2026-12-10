@@ -3,9 +3,9 @@ Supplementary DNS blocklists for AdGuard Home, maintained with version control.
 
 ## Lists
 
-- [blocklist.txt](blocklist.txt): 21 initial conservative DNS rules for advertising, analytics, attribution and telemetry. Start here, after reviewing the rules. Not guaranteed free of false positives.
-- [aggressive.txt](aggressive.txt): 58 optional higher-risk rules. Review or promote individual rules rather than enabling this entire list. May break video playback, sign-in, website consent, affiliate/email links, fraud checks, notifications or app features.
-- [allowlist.txt](allowlist.txt): contains a reserved `example.invalid` placeholder so the subscription can be initialized; add only confirmed operational exceptions.
+- [blocklist.txt](blocklist.txt): 23 conservative DNS rules for advertising, analytics, attribution and telemetry. Start here, after reviewing the rules. Not guaranteed free of false positives.
+- [aggressive.txt](aggressive.txt): 56 optional higher-risk rules. Review or promote individual rules rather than enabling this entire list. May break video playback, sign-in, website consent, affiliate/email links, fraud checks, notifications or app features.
+- [allowlist.txt](allowlist.txt): contains reserved `example.invalid` and `example.test` placeholders so the subscription can be initialized; add only confirmed operational exceptions.
 
 ## AdGuard Home subscriptions
 
@@ -18,7 +18,7 @@ Add https://raw.githubusercontent.com/jaymekohler/personal-dns-blocklist/main/al
 
 ## Maintenance
 
-- Use one domain rule per line (`||domain.example^`); it covers the domain and subdomains. An exception uses `@@||domain.example^`.
+- Use one domain rule per line (`||domain.example^`); it covers the domain and subdomains. Use plain domain entries in the dedicated DNS allowlist; use `@@||domain.example^` for an exception in custom filtering rules.
 - Prefer narrow endpoints over broad parent domains. Preserve optional broad parent rules separately when a narrower endpoint is already in the primary list.
 - Add confirmed candidates, group by purpose, deduplicate and review breakage before activation. Do not infer tracking solely from an adblock test result.
 - DNS cannot filter URL paths. Path-only candidates are recorded as comments in aggressive.txt instead of silently blocking whole sites.
