@@ -1,3 +1,4 @@
 ! Title: Personal DNS Allowlist
-! Reserved non-resolving placeholder to keep the subscription nonempty.
-@@||example.invalid^
+! Reserved placeholder domains. Subscribe only under DNS allowlists.
+example.invalid
+example.test
